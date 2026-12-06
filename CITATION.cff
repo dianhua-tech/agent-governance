@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "如引用本倉庫文件，請使用以下格式 / If you use these works, please cite as:"
+title: "Agent Governance Publications: Mutual Oversight · Dual-Implementation Verification · Governance Primitives · Honesty Ledger"
+abstract: "互相監察制框架、雙實作驗證方法論、Agent 治理原語規格、Fabrication Incident 處理協議——來自一個雙 AI agent 家庭部署七個月嘅實戰紀錄。Mutual oversight framework and governance primitives from a two-agent household deployment."
+authors:
+  - name: "Dianhua Tech (點化科技)"
+identifiers:
+  - type: url
+    value: "https://github.com/dianhua-tech/agent-governance"
+repository-code: "https://github.com/dianhua-tech/agent-governance"
+keywords:
+  - agent-governance
+  - mutual-oversight
+  - verification
+  - ai-safety
+  - dual-implementation
+license: "CC-BY-4.0"
+date-released: "2026-12-06"
