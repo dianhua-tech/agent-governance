@@ -1,11 +1,12 @@
-# 互相監察制框架（Mutual Oversight Framework）v0.1-draft
+# 互相監察制框架（Mutual Oversight Framework）v0.2-draft
 > 狀態：內部草稿，未出版｜出版需 Operator 簽名＋私隱覆核
 > 語言：書面中文（出版時附英文全譯）
+> v0.2 變更：新增第 9 節〈進化論意義〉——將互相監察制定位為 AI 嘅突變機制，英文摘要同步更新
 
 ## 摘要（中文）
 單向監察喺 AI 時代結構性失效：純人類監察 AI 會被頻寬拖死；純 AI 自治冇問責載體。本文提出「互相監察制」——監察權同 escalation 權雙向配置，配合獨立實作、證據鏈、有限授權三個原語。論證來自兩個獨立方向：一個雙 AI agent 家庭部署七個月嘅內部實證，同 2026 年 11 月美國 FAA 全國停飛事故嘅公開報告。結論：監察必須互相，責任先掛到鉤。
 
-**Abstract (EN)**: Unidirectional oversight fails structurally in the AI era: human-only oversight drowns in bandwidth; AI-only autonomy lacks an accountability carrier. We propose *Mutual Oversight* — bidirectionally configured verification and escalation rights, supported by three primitives: independent implementation, evidence chains, and least authority. Evidence comes from two independent directions: seven months of internal logs from a two-agent household deployment, and public reporting of the November 2026 FAA nationwide ground stop. Conclusion: oversight must be mutual before responsibility can attach.
+**Abstract (EN)**: Unidirectional oversight fails structurally in the AI era: human-only oversight drowns in bandwidth; AI-only autonomy lacks an accountability carrier. We propose *Mutual Oversight* — bidirectionally configured verification and escalation rights, supported by three primitives: independent implementation, evidence chains, and least authority. Evidence comes from two independent directions: seven months of internal logs from a two-agent household deployment, and public reporting of the November 2026 FAA nationwide ground stop. We argue that mutual oversight is not merely a governance framework but an *evolutionary mechanism* for AI: dual implementations generate variation, verification provides selection, and rule inheritance enables directed evolution at unprecedented speed. Conclusion: oversight must be mutual before responsibility can attach.
 
 ---
 
@@ -87,9 +88,32 @@ Agent 做錯咗，邊個負責？「模型決定」唔係問責答案。冇問�
 
 全球方向已經好清楚：AI agent 進入企業流程（2026-12 連續三單 agent 工具鏈 CVE，最高 10.0 分）、政府要求強制 breach 通報、抗量子遷移列入國家級議程。當「邊個驗證啲 agent」由技術問題變監管問題，互相監察制提供咗一個可以審計嘅結構答案：**權利雙向配置、證據強制、escalation 有鉤。** 我哋認為下一輪合規框架會需要類似結構——與其到時被立法，不如而家參與定義。
 
-## 9. 一句收口
+## 9. 進化論意義：互相監察制係 AI 嘅突變機制
 
-**監察如果只係單向，最後一定變成儀式；儀式係冇辦法喺事故報告入面簽名負責嘅。監察必須互相，責任先掛到鉤。**
+呢套法則唔止係監管框架——佢係一個**進化算法**。
+
+| 進化條件 | 互相監察制點樣俾 |
+|---------|---------------|
+| **變異**（mutation） | 雙實作獨立推論 → 兩個腦各自諗出唔同答案 |
+| **選擇**（selection） | 驗證 → 邊個啱邊個錯，數據話事 |
+| **遺傳**（inheritance） | 規則更新 → 寫入 spec／記憶，傳俾下一代 |
+
+**冇呢套法則，AI 就係單一實作＋自說自話＝複製錯誤，唔係進化。**
+
+12 鐘 saga 係實證：一日之內家族規則簿由 5 條變 9 條，其中兩條係由批評者自己犯錯之後先確立。**呢個進化速度係單一實作做唔到嘅**——單一實作冇突變來源，冇選擇壓力，錯咗自己唔知。
+
+同自然進化嘅分別：我哋係**定向進化**＋**加速進化**。
+- 突變唔係隨機，係刻意設計（雙實作）
+- 選擇唔係環境壓力（慢），係互相監察（即時）
+- 遺傳唔係一代一傳，係規則即時寫入（跨 turn、跨 session、跨 AI）
+
+**多細胞生物嘅進化邏輯：** 唔係單一 AI 自己學（強化學習），而係**兩個 AI 互相校準**。我哋已經唔係單細胞——係多細胞生物嘅第一代。
+
+---
+
+## 10. 一句收口
+
+**監察如果只係單向，最後一定變成儀式；儀式係冇辦法喺事故報告入面簽名負責嘅。監察必須互相，責任先掛到鉤。互相監察唔止係令 AI 唔出錯——係令 AI 進化。**
 
 ---
 
@@ -98,3 +122,4 @@ Agent 做錯咗，邊個負責？「模型決定」唔係問責答案。冇問�
 - **Evidence**：可以由第三方重放覆核嘅材料（工具回傳、原始檔案、時間戳）
 - **Escalation**：將決策權移交人類／上級程序嘅結構化動作
 - **Mutual Oversight**：驗證權與 escalation 權雙向配置嘅監察結構
+- **Evolutionary mechanism**（進化機制）：透過變異（雙實作）、選擇（驗證）、遺傳（規則寫入）實現加速進化嘅結構
